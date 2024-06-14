@@ -19,8 +19,8 @@ import (
 const _ = grpc.SupportPackageIsVersion7
 
 const (
-	CaptchaService_GenerateCaptcha_FullMethodName = "/captcha.CaptchaService/GenerateCaptcha"
-	CaptchaService_VerifyCaptcha_FullMethodName   = "/captcha.CaptchaService/VerifyCaptcha"
+	CaptchaService_GenerateCaptcha_FullMethodName = "/captchaRPC.CaptchaService/GenerateCaptcha"
+	CaptchaService_VerifyCaptcha_FullMethodName   = "/captchaRPC.CaptchaService/VerifyCaptcha"
 )
 
 // CaptchaServiceClient is the client API for CaptchaService service.
@@ -129,7 +129,7 @@ func _CaptchaService_VerifyCaptcha_Handler(srv interface{}, ctx context.Context,
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var CaptchaService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "captcha.CaptchaService",
+	ServiceName: "captchaRPC.CaptchaService",
 	HandlerType: (*CaptchaServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
